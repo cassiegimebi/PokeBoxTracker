@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "fetched_at": "2026-12-02T21:00:22.188Z",
+  "box": {
+    "id": "sv4a_box",
+    "name_en": "Shiny Treasure ex Booster Box",
+    "name_ja": "シャイニートレジャーex BOX",
+    "snkrdunk_product_id": 151755,
+    "snkrdunk_size_id": 1
+  },
+  "price": {
+    "current_jpy": 14800,
+    "previous_jpy": 31000,
+    "change_jpy": -16200,
+    "change_pct": -52.26,
+    "direction": "down"
+  },
+  "sales": {
+    "last_24h": 3,
+    "last_7d": 18
+  },
+  "debug": {
+    "available_sizes_in_response": [
+      "1個",
+      "2個",
+      "5個"
+    ]
+  }
+}
