@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "fetched_at": "2026-12-06T06:51:33.032Z",
+  "fetched_at": "2026-12-06T17:43:58.992Z",
   "box": {
     "id": "sv4a_box",
     "name_en": "Shiny Treasure ex Booster Box",
@@ -9,19 +9,20 @@
     "snkrdunk_size_id": 1
   },
   "price": {
-    "current_jpy": 14399,
+    "current_jpy": 13700,
     "previous_jpy": 13800,
-    "change_jpy": 599,
-    "change_pct": 4.34,
-    "direction": "up"
+    "change_jpy": -100,
+    "change_pct": -0.72,
+    "direction": "down"
   },
   "sales": {
-    "last_24h": 5,
-    "last_7d": 17
+    "last_24h": 6,
+    "last_7d": 20
   },
   "debug": {
     "available_sizes_in_response": [
       "1個",
+      "5個",
       "10個",
       "3個"
     ]
