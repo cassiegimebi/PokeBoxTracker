@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "fetched_at": "2026-12-08T10:31:40.130Z",
+  "fetched_at": "2026-12-08T23:22:47.676Z",
   "box": {
     "id": "sv2a_box",
     "name_en": "Pokémon 151 Booster Box",
@@ -9,24 +9,24 @@
     "snkrdunk_size_id": 1
   },
   "price": {
-    "current_jpy": 43000,
+    "current_jpy": 42900,
     "previous_jpy": 430000,
-    "change_jpy": -387000,
-    "change_pct": -90,
+    "change_jpy": -387100,
+    "change_pct": -90.02,
     "direction": "down"
   },
   "sales": {
-    "last_24h": 11,
+    "last_24h": 13,
     "last_7d": 20
   },
   "debug": {
     "available_sizes_in_response": [
       "1個",
+      "5個",
       "4個",
       "2個",
       "10個",
-      "3個",
-      "5個"
+      "3個"
     ]
   }
 }
