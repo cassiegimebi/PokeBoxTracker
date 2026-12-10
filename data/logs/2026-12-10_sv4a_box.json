@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "fetched_at": "2026-12-10T02:43:25.522Z",
+  "fetched_at": "2026-12-10T17:53:48.513Z",
   "box": {
     "id": "sv4a_box",
     "name_en": "Shiny Treasure ex Booster Box",
@@ -22,8 +22,9 @@
   "debug": {
     "available_sizes_in_response": [
       "1個",
-      "5個",
-      "2個"
+      "10個",
+      "2個",
+      "5個"
     ]
   }
 }
