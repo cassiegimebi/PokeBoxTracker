@@ -1445,6 +1445,12 @@
         "snkrdunk_jpy": 44900,
         "snkrdunk_sales_24h": 7,
         "snkrdunk_sales_7d": 20
+      },
+      {
+        "date": "2026-12-22",
+        "snkrdunk_jpy": 44500,
+        "snkrdunk_sales_24h": 6,
+        "snkrdunk_sales_7d": 20
       }
     ]
   },
@@ -2893,6 +2899,12 @@
         "date": "2026-12-21",
         "snkrdunk_jpy": 14900,
         "snkrdunk_sales_24h": 3,
+        "snkrdunk_sales_7d": 20
+      },
+      {
+        "date": "2026-12-22",
+        "snkrdunk_jpy": 15500,
+        "snkrdunk_sales_24h": 14,
         "snkrdunk_sales_7d": 20
       }
     ]
