@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "fetched_at": "2026-12-31T05:47:05.136Z",
+  "fetched_at": "2026-12-31T14:10:01.959Z",
   "box": {
     "id": "sv4a_box",
     "name_en": "Shiny Treasure ex Booster Box",
@@ -16,8 +16,8 @@
     "direction": "up"
   },
   "sales": {
-    "last_24h": 10,
-    "last_7d": 16
+    "last_24h": 0,
+    "last_7d": 14
   },
   "debug": {
     "available_sizes_in_response": [
